@@ -1,9 +1,13 @@
 using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class GameManager : MonoBehaviour
 {
+
+    public Button Extrasettingspause;
+    public Button Extrasettingsfastfoward;
     public static GameManager Instance;
 
     //public int money = 100;
@@ -39,7 +43,11 @@ public class GameManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        Button Extrasettingspause = gameObject.GetComponent<Button>();
+        Extrasettingspause.onClick.AddListener(Pause);
 
+        Button Extrasettingsfastfoward = gameObject.GetComponent<Button>();
+        Extrasettingsfastfoward.onClick.AddListener(FastForward);
     }
     void Awake()
     {

@@ -2187,6 +2187,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 11a8c88effdff38429d6b186da7dfa78, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  Extrasettingspause: {fileID: 1044934797}
+  Extrasettingsfastfoward: {fileID: 1111513516}
   baseHealth: 10
   currentWave: 0
   score: 0
@@ -5072,7 +5074,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &813433061
 RectTransform:
   m_ObjectHideFlags: 0
@@ -5746,8 +5748,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1165932886}
-        m_TargetAssemblyTypeName: UIButtons, Assembly-CSharp
+      - m_Target: {fileID: 327261840}
+        m_TargetAssemblyTypeName: GameManager, Assembly-CSharp
         m_MethodName: Pause
         m_Mode: 1
         m_Arguments:
@@ -6273,8 +6275,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1165932886}
-        m_TargetAssemblyTypeName: UIButtons, Assembly-CSharp
+      - m_Target: {fileID: 327261840}
+        m_TargetAssemblyTypeName: GameManager, Assembly-CSharp
         m_MethodName: FastForward
         m_Mode: 1
         m_Arguments:
@@ -7758,7 +7760,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1218255396
 RectTransform:
   m_ObjectHideFlags: 0
@@ -9475,7 +9477,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1564603036
 RectTransform:
   m_ObjectHideFlags: 0
@@ -10922,7 +10924,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1749533970}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 2130477815}
+        m_TargetAssemblyTypeName: EnemySpawnerV2, Assembly-CSharp
+        m_MethodName: StartWaveEarly
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1749533970
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12150,6 +12164,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b63aaa7605aae1d4981c51629dfcbefc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemySpawnerV2
+  StartWave: {fileID: 1749533969}
   waves:
   - groups:
     - enemyPrefab: {fileID: 19945890989971480, guid: 0334f0d20b4c0a0439bccef8be3b3c8b, type: 3}

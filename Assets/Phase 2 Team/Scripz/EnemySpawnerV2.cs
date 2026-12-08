@@ -2,9 +2,13 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class EnemySpawnerV2 : MonoBehaviour
 {
+
+    public Button StartWave;
+
     public enum WaveState
     {
         Preparing,
@@ -59,8 +63,11 @@ public class EnemySpawnerV2 : MonoBehaviour
     private List<GameObject> activeEnemies =
         new List<GameObject>();
 
+
     private void Start()
     {
+
+
         if (waves == null || waves.Length == 0 || spawnPositions == null || spawnPositions.Length < 3)
 
         {
