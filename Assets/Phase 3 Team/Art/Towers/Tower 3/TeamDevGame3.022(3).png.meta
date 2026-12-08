@@ -1,0 +1,416 @@
+fileFormatVersion: 2
+guid: 4639549636b48ea4d8fede71b8d587d9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1617548420058470868
+    second: TeamDevGame3.022(3)_0
+  - first:
+      213: 6032840440691287027
+    second: TeamDevGame3.022(3)_1
+  - first:
+      213: 4823591106225300188
+    second: TeamDevGame3.022(3)_2
+  - first:
+      213: -6579581217749610736
+    second: TeamDevGame3.022(3)_3
+  - first:
+      213: 1073710461556152374
+    second: TeamDevGame3.022(3)_4
+  - first:
+      213: 761944477949495045
+    second: TeamDevGame3.022(3)_5
+  - first:
+      213: -1076903333556512073
+    second: TeamDevGame3.022(3)_6
+  - first:
+      213: -8696647752879109166
+    second: TeamDevGame3.022(3)_7
+  - first:
+      213: -1355950407981357636
+    second: TeamDevGame3.022(3)_8
+  - first:
+      213: 6510524468570895930
+    second: TeamDevGame3.022(3)_9
+  - first:
+      213: 3814268614071557832
+    second: TeamDevGame3.022(3)_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1000
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TeamDevGame3.022(3)_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d95498c7bfa27610800000000000000
+      internalID: 1617548420058470868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TeamDevGame3.022(3)_1
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 1724
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f3e30eda64f8b350800000000000000
+      internalID: 6032840440691287027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TeamDevGame3.022(3)_2
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 14
+        width: 1127
+        height: 1667
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd2ea4cfd86d0f240800000000000000
+      internalID: 4823591106225300188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TeamDevGame3.022(3)_3
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 1199
+        width: 107
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01fc3391eb1a0b4a0800000000000000
+      internalID: -6579581217749610736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TeamDevGame3.022(3)_4
+      rect:
+        serializedVersion: 2
+        x: 1589
+        y: 1334
+        width: 17
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 638dcacd9f596ee00800000000000000
+      internalID: 1073710461556152374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TeamDevGame3.022(3)_5
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 1349
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50700ca3778f29a00800000000000000
+      internalID: 761944477949495045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TeamDevGame3.022(3)_6
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 1034
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba1ee1bf121e01f0800000000000000
+      internalID: -1076903333556512073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TeamDevGame3.022(3)_7
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 764
+        width: 167
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2db01f012fc4f4780800000000000000
+      internalID: -8696647752879109166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TeamDevGame3.022(3)_8
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 704
+        width: 167
+        height: 347
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb5a93fb942be2de0800000000000000
+      internalID: -1355950407981357636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TeamDevGame3.022(3)_9
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 989
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3638aa82870a5a50800000000000000
+      internalID: 6510524468570895930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TeamDevGame3.022(3)_10
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 494
+        width: 107
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ce18ab78110fe430800000000000000
+      internalID: 3814268614071557832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 89b2c9202727cc342b8e6c5f2468864d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TeamDevGame3.022(3)_0: 1617548420058470868
+      TeamDevGame3.022(3)_1: 6032840440691287027
+      TeamDevGame3.022(3)_10: 3814268614071557832
+      TeamDevGame3.022(3)_2: 4823591106225300188
+      TeamDevGame3.022(3)_3: -6579581217749610736
+      TeamDevGame3.022(3)_4: 1073710461556152374
+      TeamDevGame3.022(3)_5: 761944477949495045
+      TeamDevGame3.022(3)_6: -1076903333556512073
+      TeamDevGame3.022(3)_7: -8696647752879109166
+      TeamDevGame3.022(3)_8: -1355950407981357636
+      TeamDevGame3.022(3)_9: 6510524468570895930
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

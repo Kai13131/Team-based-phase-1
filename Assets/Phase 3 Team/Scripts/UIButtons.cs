@@ -6,21 +6,21 @@ using UnityEngine.UI;
 
 public class UIButtons : MonoBehaviour
 {
-    [SerializeField] private bool isCurrentlyBuilding;
-    [SerializeField] private bool isPaused;
-    [SerializeField] private float fastForward;
-    [SerializeField] private bool isFastForwarding;
-    [SerializeField] private bool isGameEnded;
-    [SerializeField] private float defaultFixedDeltaTime;
+     private bool isCurrentlyBuilding;
+     private bool isPaused;
+     private float fastForward;
+     private bool isFastForwarding;
+     private bool isGameEnded;
+     private float defaultFixedDeltaTime;
 
-    [SerializeField] private GameObject selectedTower;
+     private GameObject selectedTower;
     [SerializeField] public GameObject buildTiles;
 
-    [SerializeField] public GameObject HolyTowerPrefab;
-    [SerializeField] public GameObject IceTowerPrefab;
-    [SerializeField] public GameObject MagicTowerPrefab;
+    public GameObject HolyTowerPrefab;
+    public GameObject IceTowerPrefab;
+    public GameObject MagicTowerPrefab;
 
-
+    public float h_offset = 0.5f;
 
     public Button Extrasettingsbutton;
     public Button Extrasettingsbuttonclose;
@@ -194,5 +194,60 @@ public class UIButtons : MonoBehaviour
         Debug.Log("Selected Advanced Tower");
         buildTiles.SetActive(true);
     }
+
+    public bool BuildTower(Vector3 position, BuildTile tile)
+    {
+        if (selectedTower == null)
+        {
+            Debug.Log("Please select a tower first!");
+            return false;
+        }
+
+        Towers towerData = selectedTower.GetComponent<Towers>();
+
+        if (towerData == null)
+        {
+            Debug.LogError("Selected tower does not have a Towers component!");
+            return false;
+        }
+
+        // Check if the tower exceeds available efficiency.
+        if (GameManager.Instance.currentEfficiency + towerData.efficiencyCost >
+            GameManager.Instance.maxEfficiency)
+        {
+            Debug.Log("Not enough efficiency!");
+            return false;
+        }
+
+        // Spawn the selected tower.
+
+        //Height offset add
+        position = new Vector2(position.x, position.y + h_offset);
+
+        GameObject newTower = Instantiate(selectedTower, position, Quaternion.identity);
+
+        // Get the existing Towers component.
+        Towers newTowerScript = newTower.GetComponent<Towers>();
+
+        // Register efficiency before placing the tower.
+        if (newTowerScript == null || !newTowerScript.RegisterEfficiency())
+        {
+            Destroy(newTower);
+            return false;
+        }
+
+        // Assign tower to its build tile.
+        tile.SetTower(newTower);
+        newTowerScript.SetBuildTile(tile);
+
+        buildTiles.SetActive(false);
+
+        Debug.Log("Tower built!");
+        isCurrentlyBuilding = false;
+        return true;
+    }
+
+    public bool IsCurrentlyBuilding => isCurrentlyBuilding;
+
 
 }

@@ -12,7 +12,9 @@ public class BuildManager : MonoBehaviour
     public Button Towerbuildbutton2;
     public Button Towerbuildbutton3;
 
-    public GameObject selectedTower;
+    public GameObject Towerbuildtab;
+
+    private GameObject selectedTower;
 
     public GameObject buildTiles;
     public float h_offset = 0.5f;
@@ -32,6 +34,17 @@ public class BuildManager : MonoBehaviour
     void Start()
     {
 
+
+        Button Towerbuildbutton1 = gameObject.GetComponent<Button>();
+        Towerbuildbutton1.onClick.AddListener(PlaceTower1);
+
+        Button Towerbuildbutton2 = gameObject.GetComponent<Button>();
+        Towerbuildbutton2.onClick.AddListener(PlaceTower2);
+
+        Button Towerbuildbutton3 = gameObject.GetComponent<Button>();
+        Towerbuildbutton3.onClick.AddListener(PlaceTower3);
+
+        selectedTower = HolyTowerPrefab;
         
 
     }
@@ -71,6 +84,38 @@ public class BuildManager : MonoBehaviour
             buildTiles.SetActive(true);
         }
     }
+
+
+    public void PlaceTower1()
+    {
+        Towerbuildtab.SetActive(false);
+        Debug.Log("Tower 1 Placement");
+        isCurrentlyBuilding = true;
+        selectedTower = HolyTowerPrefab;
+        Debug.Log("Selected Standard Tower");
+        buildTiles.SetActive(true);
+    }
+
+    public void PlaceTower2()
+    {
+        Towerbuildtab.SetActive(false);
+        Debug.Log("Tower 2 Placement");
+        isCurrentlyBuilding = true;
+        selectedTower = IceTowerPrefab;
+        Debug.Log("Selected Slow Tower");
+        buildTiles.SetActive(true);
+    }
+
+    public void PlaceTower3()
+    {
+        Towerbuildtab.SetActive(false);
+        Debug.Log("Tower 3 Placement");
+        isCurrentlyBuilding = true;
+        selectedTower = MagicTowerPrefab;
+        Debug.Log("Selected Advanced Tower");
+        buildTiles.SetActive(true);
+    }
+
 
     public bool BuildTower(Vector3 position, BuildTile tile)
     {

@@ -5941,8 +5941,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1165932886}
-        m_TargetAssemblyTypeName: UIButtons, Assembly-CSharp
+      - m_Target: {fileID: 1324280674}
+        m_TargetAssemblyTypeName: BuildManager, Assembly-CSharp
         m_MethodName: PlaceTower1
         m_Mode: 1
         m_Arguments:
@@ -6742,8 +6742,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1165932886}
-        m_TargetAssemblyTypeName: UIButtons, Assembly-CSharp
+      - m_Target: {fileID: 1324280674}
+        m_TargetAssemblyTypeName: BuildManager, Assembly-CSharp
         m_MethodName: PlaceTower3
         m_Mode: 1
         m_Arguments:
@@ -6992,17 +6992,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 79f5f6297ae93574da2372ba712b7590, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIButtons
-  isCurrentlyBuilding: 0
-  isPaused: 0
-  fastForward: 4
-  isFastForwarding: 0
-  isGameEnded: 0
-  defaultFixedDeltaTime: 0
-  selectedTower: {fileID: 1324280672}
   buildTiles: {fileID: 1766968784}
   HolyTowerPrefab: {fileID: 2288138275922559129, guid: 32fd07b6f9cb0154daaedb24983ed7db, type: 3}
   IceTowerPrefab: {fileID: 6377067038368873698, guid: 1f5144febbd862c48af95b12a71ec053, type: 3}
   MagicTowerPrefab: {fileID: 1826288023490369252, guid: f32097c64361c6d4fb2d60c05e45bcac, type: 3}
+  h_offset: 0.5
   Extrasettingsbutton: {fileID: 232389017}
   Extrasettingsbuttonclose: {fileID: 1968550307}
   Extrasettingstab: {fileID: 1564603035}
@@ -8372,13 +8366,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 651ea07ce49fa4741bf93b952f77199d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BuildManager
-  HolyTowerPrefab: {fileID: 2288138275922559129, guid: 32fd07b6f9cb0154daaedb24983ed7db, type: 3}
-  IceTowerPrefab: {fileID: 6377067038368873698, guid: 1f5144febbd862c48af95b12a71ec053, type: 3}
-  MagicTowerPrefab: {fileID: 1826288023490369252, guid: f32097c64361c6d4fb2d60c05e45bcac, type: 3}
+  HolyTowerPrefab: {fileID: 2288138275922559129, guid: 4d6cd034bd4f6f1419289859b53bf12f, type: 3}
+  IceTowerPrefab: {fileID: 6377067038368873698, guid: b4a054acbcddade4dbf668ca7653aab7, type: 3}
+  MagicTowerPrefab: {fileID: 1826288023490369252, guid: 7972ee31d9ab5d944aa5ef2457fa6043, type: 3}
   Towerbuildbutton1: {fileID: 1054820367}
   Towerbuildbutton2: {fileID: 1450059809}
   Towerbuildbutton3: {fileID: 1142046553}
-  selectedTower: {fileID: 0}
+  Towerbuildtab: {fileID: 330295726}
   buildTiles: {fileID: 1766968784}
   h_offset: 0.5
   buildTimeScale: 0.5
@@ -8939,8 +8933,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1165932886}
-        m_TargetAssemblyTypeName: UIButtons, Assembly-CSharp
+      - m_Target: {fileID: 1324280674}
+        m_TargetAssemblyTypeName: BuildManager, Assembly-CSharp
         m_MethodName: PlaceTower2
         m_Mode: 1
         m_Arguments:
