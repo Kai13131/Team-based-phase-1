@@ -130,6 +130,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Towers
   efficiencyCost: 3
   upgradeEfficiencyCost: 1
+  anim: {fileID: 0}
+  upgraded: 1
   towerType: 0
   bulletPrefab: {fileID: 202945021396969657, guid: 8f8d5ad7de1eb6c4bbc28c35a06a755c, type: 3}
   attackSpeed: 1

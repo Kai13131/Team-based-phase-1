@@ -6,7 +6,7 @@ using UnityEngine.UI;
 
 public class EnemySpawnerV2 : MonoBehaviour
 {
-
+    public GameObject Button;
     public Button StartWave;
 
     public enum WaveState
@@ -160,6 +160,8 @@ public class EnemySpawnerV2 : MonoBehaviour
 
     private IEnumerator SpawnWave()
     {
+        Button.SetActive(false);
+
         WaveDefinition wave = waves[waveIndex];
 
         if (wave != null && wave.groups != null)

@@ -13,6 +13,9 @@ public class Towers : MonoBehaviour
     public int efficiencyCost = 1;
     public int upgradeEfficiencyCost = 1;
 
+    public Animator anim;
+
+    public bool upgraded;
 
     // Tracks effienciency consumed by the tower.
 
@@ -44,6 +47,8 @@ public class Towers : MonoBehaviour
         //spriteRenderer = GetComponent<SpriteRenderer>();
 
         //UpdateSprite();
+
+        anim = GetComponent<Animator>();
     }
     // Connect this tower to its BuildTile
     public void SetBuildTile(BuildTile tile)
@@ -111,6 +116,8 @@ public class Towers : MonoBehaviour
 
         // Increase level
         upgradeLevel++;
+
+        anim.SetBool("upgraded", true);
 
         // Increase stats
         bulletDamage += 5;
